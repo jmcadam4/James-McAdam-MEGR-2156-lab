@@ -8,6 +8,8 @@ Week 2 is refinement and the final presentation. The goal is to take what we lea
 
 The problem, research, and first prototype are covered in [Final Project Pt. 1](../finalprojectpt1/index.md). In short, we are building a rotary cutter for medical tubing used in quality control. The existing pneumatic cutter chops straight down, so it crushes thin, soft tubes, and its blade is exposed. Our design spins an enclosed razor blade around a fixed tube and feeds it slowly into the wall, so only a small section of the wall is being cut at any moment.
 
+There are two ways to cut around a tube: spin the tube against a fixed blade, or spin the blade around a fixed tube. We chose to spin the blade. Spinning the tube would put the whole length of the tube in torsion, which takes a lot of torque with soft tubing, and a long tube would flop around as it spins.
+
 ## Peer Feedback
 
 <!-- TODO: add images of the peer feedback from the worksheet. -->
@@ -47,7 +49,7 @@ The first prototype showed that the barrel could rotate on rollers and that a lo
   <img src="cad_roller_layout.png" alt="roller layout sketch: four rollers spaced 30 degrees apart under the barrel, dimensions in inches" style="flex:1 1 0; min-width:0; height:400px; object-fit:contain; background:#f5f5f5; border-radius:4px;">
 </div>
 
-The roller layout puts four rollers under the barrel, spaced 30° apart. The sketch dimensions (in inches) set the roller pin holes, roller diameter, and the two barrel diameters the rollers are located from.
+The barrel sits on eight rollers around the frame, four in each half. The layout sketch shows the four in the lower half, spaced 30° apart. The sketch dimensions (in inches) set the roller pin holes, roller diameter, and the two barrel diameters the rollers are located from.
 
 <!-- TODO: CAD views of the flexure, the tube clamp with its gears, and the carriage plates. Add a download link to the final STL/STEP like in Pt. 1. -->
 
@@ -143,7 +145,7 @@ The blade clamp plate on the carriage is the SLA part. It is small and has to ho
 ### Replacing the Blade
 
 1. Rotate the barrel 90° to reach the blade mounting hardware.
-2. Unscrew the two screws holding the blade in place and remove the blade.
+2. Unscrew the two screws holding the blade in place and remove the blade. The carriage takes a Derby Professional single-edge razor blade.
 3. Install the new blade, reinstall the two screws, and make sure the blade is held securely before use.
 
 ### Making a Cut
@@ -157,7 +159,13 @@ The blade clamp plate on the carriage is the SLA part. It is small and has to ho
 
 ## Presentation
 
-<!-- TODO: image of the one-slide summary. -->
+<img src="presentation_slide.png" alt="one-slide project summary: why the blade rotates instead of the tube, what the cutter does, its three components (carriage, cylinder, clamp), and CAD figures of the section view, clamp, carriage, roller layout, and full assembly" style="display:block; max-width:100%; margin:1em auto; border-radius:4px;">
+
+The slide covers the main design decision, what the cutter does, and the three main assemblies:
+
+- **Carriage:** holds the razor mechanism and the structure inside the cylinder.
+- **Cylinder:** the rotating barrel, which sits on eight rollers around the frame.
+- **Clamp:** holds the tube centered while the blade spins around it.
 
 ## Final Video
 
