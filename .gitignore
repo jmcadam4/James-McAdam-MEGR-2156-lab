@@ -15,3 +15,6 @@ Thumbs.db
 ~$*.pptx
 *.bak
 *.tmp
+
+# Windows folder metadata
+desktop.ini
